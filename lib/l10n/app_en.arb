@@ -1,0 +1,342 @@
+{
+  "@@locale": "en",
+  "appName": "TASHEER",
+  "tagline": "Saudi Visa Services",
+  "demoAppDisclaimer": "DEMO APPLICATION — NOT CONNECTED TO TASHEER OFFICIAL SYSTEMS",
+  "navHome": "Home",
+  "navSettings": "Settings",
+  "homeCatalogueTitle": "Saudi visa categories",
+  "homeCatalogueNote": "National KSA Visa portal catalogue. This is not a list of what is available at the Damascus center.",
+  "availabilityNotConfirmed": "Damascus availability: not confirmed in public sources",
+  "provenanceKsaVisa": "KSA Visa national portal",
+  "provenanceDemoOnly": "Demo only",
+  "sourceCheckedOn": "Checked {date}",
+  "@sourceCheckedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsLanguage": "Language",
+  "settingsTheme": "Appearance",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "skip": "Skip",
+  "continueLabel": "Continue",
+  "getStarted": "Get started",
+  "onboardingTitle1": "Discover visa services",
+  "onboardingBody1": "Browse the Saudi visa categories published on the national portal.",
+  "onboardingTitle2": "Understand the requirements",
+  "onboardingBody2": "See what each service needs and track your documents with a checklist.",
+  "onboardingTitle3": "Find a service center",
+  "onboardingBody3": "Review center information, clearly separating confirmed facts from demo entries.",
+  "onboardingTitle4": "Book and manage appointments",
+  "onboardingBody4": "Try a simulated booking flow. Nothing is sent to Tasheer.",
+  "onboardingPageOf": "Page {current} of {total}",
+  "@onboardingPageOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "navCenters": "Centers",
+  "navRequirements": "Requirements",
+  "searchHint": "Search",
+  "noResults": "No results found",
+  "notPubliclyConfirmed": "Not publicly confirmed",
+  "demoCenterNote": "Demo representation of the reported center. Not connected to the center.",
+  "centerNotFound": "Center not found",
+  "centerReportedName": "Reported name",
+  "centerLocation": "Location",
+  "districtLevelOnly": "District-level location only; detailed address not published in the reviewed official sources.",
+  "centerStreetAddress": "Street address",
+  "centerPhone": "Phone",
+  "centerEmail": "Branch email",
+  "centerHours": "Working hours",
+  "centerServices": "Service availability",
+  "generalContact": "General Tasheer contact",
+  "generalContactNote": "General Tasheer contact — not a verified local branch contact",
+  "sourcesTitle": "Sources",
+  "limitationsLabel": "Limitations",
+  "scopeCompanyWide": "Company-wide",
+  "scopeNational": "National platform",
+  "scopeMofa": "MOFA service",
+  "scopeDamascus": "Damascus center",
+  "provenanceTasheer": "Tasheer publication",
+  "provenanceMofa": "MOFA requirement",
+  "provenanceSana": "SANA report",
+  "requirementsDisclaimer": "Illustrative guidance — confirm the current requirements for your exact case through KSA Visa / MOFA and the relevant Tasheer center",
+  "requirementsNotFound": "Requirement set not found",
+  "preparedProgress": "{done} of {total} prepared",
+  "@preparedProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "warningsTitle": "Important notes",
+  "evidenceOfficial": "Officially published",
+  "evidenceFormField": "Common information field",
+  "evidenceIllustrative": "May be requested",
+  "evidenceConfirm": "Confirm with the official channel",
+  "aboutTitle": "About TASHEER demo",
+  "aboutBody": "This is an independent demo prototype of a visa-services app, built for a management proposal. It is not an official Tasheer application and is not connected to Tasheer, KSA Visa, MOFA or any other system. All bookings, applications, tracking results and fees are local simulations. Official information shown carries its source and check date; anything else is labelled demo or not publicly confirmed.",
+  "privacyTitle": "Privacy information",
+  "privacyBody": "The app works offline. Everything you enter stays on this device in local storage and is never transmitted. Use sample data only, and do not enter real passport or payment details. You can erase all stored demo data at any time from Settings.",
+  "appVersion": "Version {version}",
+  "@appVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "addFamilyMember": "Add family member",
+  "applicantCount": "Applicants: {count}",
+  "@applicantCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "applicantsLabel": "Applicants",
+  "appointmentDetails": "Appointment details",
+  "appointmentNotFound": "Appointment not found",
+  "availabilityLabel": "Availability at Damascus",
+  "availabilityUnverified": "Damascus availability: not confirmed",
+  "back": "Back",
+  "bookButton": "Book appointment",
+  "bookingAvailabilityWarning": "This is a demonstration. Actual availability of any service at the Damascus center must be confirmed with the official channel.",
+  "bookingDisclaimer": "DEMO BOOKING — NOT SUBMITTED TO TASHEER",
+  "bookingReference": "Booking reference",
+  "bookingStepOf": "Step {current} of {total}",
+  "@bookingStepOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "bookingTitle": "Book appointment (demo)",
+  "calendarNote": "Simulated availability for the next 30 days — not the real Tasheer schedule.",
+  "cancel": "Cancel",
+  "cancelAppointmentTitle": "Cancel appointment",
+  "cancelAppointmentBody": "This demo appointment will be marked as cancelled and its slot released. This cannot be undone.",
+  "cancelAppointmentConfirm": "Yes, cancel",
+  "keep": "Keep",
+  "categoryLabel": "Category",
+  "categoryNormal": "Normal",
+  "categoryVip": "VIP / Lounge (demo)",
+  "categoryNote": "Demo options only — no real service levels are implied.",
+  "centerLabel": "Center",
+  "collectCollected": "Collected",
+  "collectConfirmAction": "Confirm collection",
+  "collectConfirmBody": "Mark this demo passport as collected? Nothing is sent anywhere.",
+  "collectConfirmTitle": "Confirm collection",
+  "collectNotReady": "Not ready yet",
+  "collectReady": "Ready for collection",
+  "collectionDate": "Collection date",
+  "confirmBooking": "Confirm demo booking",
+  "confirmedTitle": "Demo booking saved locally",
+  "dateLabel": "Date",
+  "demoUnits": "{amount} demo units",
+  "@demoUnits": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "done": "Done",
+  "edit": "Edit",
+  "editProfile": "Edit profile",
+  "errDateRequired": "Select a date",
+  "errEmail": "Enter a valid email address",
+  "errExpiryBeforeIssue": "Expiry date must be after the issue date",
+  "errFutureDate": "Date cannot be in the future",
+  "errId": "Enter a valid ID number (digits only)",
+  "errPassportExpired": "Passport expiry date must be in the future",
+  "errPassportNumber": "Passport number must be 6–12 letters or digits",
+  "errPhone": "Enter a valid phone number",
+  "errRequired": "This field is required",
+  "errTooShort": "Please write at least 10 characters",
+  "extrasLabel": "Additional services",
+  "extrasNote": "Fees are shown in DEMO UNITS — not USD or SAR, not official, and no payment is taken.",
+  "familyIntro": "Add family members who will apply with you (optional).",
+  "feeBreakdownTitle": "Fee breakdown (demo)",
+  "feeTotal": "Total (demo units)",
+  "feesTitle": "Fees and payment",
+  "fieldAddress": "Address",
+  "fieldAuthority": "Issuing authority",
+  "fieldAuthorization": "Authorization reference (optional)",
+  "fieldDob": "Date of birth",
+  "fieldEmail": "Email",
+  "fieldExpiryDate": "Expiry date",
+  "fieldFullName": "Full name",
+  "fieldGender": "Gender",
+  "fieldInvitation": "Invitation number (optional)",
+  "fieldIssueDate": "Issue date",
+  "fieldMarital": "Marital status",
+  "fieldMobile": "Mobile number",
+  "fieldNationality": "Nationality",
+  "fieldOccupation": "Occupation",
+  "fieldPassportNumber": "Passport number",
+  "fieldPassportType": "Passport type",
+  "fieldSponsorId": "Sponsor ID / Iqama number",
+  "fieldSponsorName": "Sponsor name",
+  "genderFemale": "Female",
+  "genderMale": "Male",
+  "helpfulInfoTitle": "Helpful information",
+  "helpfulInfoBody": "Review the requirements and official-source notes before booking. Open notifications for demo updates.",
+  "historyTitle": "Status history",
+  "homeWelcome": "Welcome, {name}",
+  "@homeWelcome": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "inquiryApplicationRef": "Application reference (optional)",
+  "inquiryBooking": "Booking",
+  "inquiryCategory": "Inquiry category",
+  "inquiryDisclaimer": "DEMO — your inquiry is stored on this device only and is not sent to Tasheer.",
+  "inquiryGeneral": "General",
+  "inquiryMessage": "Message",
+  "inquiryNew": "New inquiry",
+  "inquiryOther": "Other",
+  "inquiryReference": "Reference",
+  "inquiryRequirements": "Requirements",
+  "inquirySent": "Demo inquiry saved locally",
+  "inquirySubmit": "Submit inquiry",
+  "inquiryTitle": "Visa inquiry",
+  "inquiryTracking": "Tracking",
+  "lastUpdate": "Last update",
+  "logoutReset": "Log out / reset demo",
+  "maritalDivorced": "Divorced",
+  "maritalMarried": "Married",
+  "maritalSingle": "Single",
+  "maritalWidowed": "Widowed",
+  "markAllRead": "Mark all as read",
+  "myApplications": "My applications",
+  "myAppointments": "My appointments",
+  "navAppointments": "Appointments",
+  "navProfile": "Profile",
+  "nearestCenter": "Service center",
+  "noAppointments": "No appointments here yet",
+  "noDedicatedRequirements": "No dedicated sourced requirement set exists for this service; the general form-fields set is shown.",
+  "noFees": "No bookings yet — fees appear after a demo booking.",
+  "noNotifications": "No notifications",
+  "noSlotSelected": "Select a time",
+  "noneLabel": "None",
+  "notificationsTitle": "Notifications",
+  "officialFeeLabel": "Official fee",
+  "officialFeesNote": "Official Tasheer fees are not publicly confirmed; amounts below are demo values only.",
+  "passportDiplomatic": "Diplomatic",
+  "passportDisclaimer": "DEMO — passport collection records are simulated.",
+  "passportOrdinary": "Ordinary",
+  "passportOther": "Other",
+  "passportSpecial": "Special",
+  "passportTitle": "Passport collection",
+  "payDemoAction": "Simulate payment",
+  "payDemoBody": "This only marks the booking as paid inside the demo. No payment is processed and no card details are collected.",
+  "payDemoTitle": "Simulated payment",
+  "paymentPaid": "Paid (simulated)",
+  "paymentUnpaid": "Unpaid (demo)",
+  "previousLabel": "Previous",
+  "primaryApplicant": "Primary applicant",
+  "processingLabel": "Processing time",
+  "qrNote": "The QR code contains only the demo booking reference.",
+  "relatedServices": "Related services",
+  "remove": "Remove",
+  "rescheduleConfirm": "Confirm new time",
+  "rescheduleTitle": "Reschedule",
+  "rescheduledMessage": "Appointment rescheduled",
+  "resetAction": "Erase data",
+  "resetBody": "All demo data on this device — bookings, checklist, notifications, profile and settings — will be erased and the app restarted.",
+  "resetTitle": "Clear demo data",
+  "reviewTerms": "I understand this is a local demo and nothing is submitted to Tasheer",
+  "save": "Save",
+  "serviceLabel": "Service",
+  "slotFullyBooked": "Fully booked",
+  "slotSeatsLeft": "{count} left",
+  "@slotSeatsLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "slotUnavailableError": "This time slot is no longer available. Please choose another.",
+  "sponsorLabel": "Sponsor",
+  "sponsorOptionalNote": "No sponsor details are required for this demo service. You may enter an optional authorization reference.",
+  "statusCancelled": "Cancelled",
+  "statusCompleted": "Completed",
+  "statusConfirmed": "Confirmed (demo)",
+  "statusPending": "Pending",
+  "statusRescheduled": "Rescheduled",
+  "stepApplicant": "Applicant information",
+  "stepCalendar": "Date and time",
+  "stepCategory": "Appointment category",
+  "stepCenter": "Service center",
+  "stepConfirmation": "Confirmation",
+  "stepExtras": "Additional services",
+  "stepFamily": "Family members",
+  "stepPassport": "Passport details",
+  "stepReview": "Review",
+  "stepService": "Visa service",
+  "stepSponsor": "Sponsor information",
+  "submittedOn": "Submitted",
+  "timeLabel": "Time",
+  "timelineTitle": "Status timeline",
+  "trackApproved": "Approved (demo)",
+  "trackInfoRequired": "Information required (demo)",
+  "trackReady": "Ready for collection (demo)",
+  "trackSubmitted": "Submitted (demo)",
+  "trackUnderReview": "Under review (demo)",
+  "trackingDisclaimer": "SIMULATED TRACKING — not connected to official Tasheer systems.",
+  "trackingNotFound": "No demo record found for this reference",
+  "trackingReferenceLabel": "Demo application reference",
+  "trackingTitle": "Application tracking",
+  "upcomingAppointment": "Upcoming appointment",
+  "upcomingLabel": "Upcoming",
+  "viewRequirements": "View requirements",
+  "promoBookTitle": "Book your demo appointment",
+  "promoBookBody": "Walk through all 11 booking steps — nothing is sent to Tasheer.",
+  "promoBookCta": "Start booking",
+  "promoRequirementsTitle": "Know the requirements first",
+  "promoRequirementsBody": "Sourced rules from KSA Visa and MOFA, with a checklist you can tick off.",
+  "promoTrackingTitle": "Track a demo application",
+  "promoTrackingBody": "Try the sample references DEMO-APP-1001 to 1004.",
+  "promoTrackingCta": "Open tracking",
+  "visaCategoriesTitle": "Visa categories",
+  "servicesCount": "{count} services",
+  "@servicesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quickServicesTitle": "Quick services",
+  "searchResultsTitle": "Search results",
+  "centersSubtitle": "Service centers and what is publicly confirmed",
+  "requirementsSubtitle": "Sourced requirements with a checklist",
+  "appointmentsSubtitle": "Your demo bookings"
+}
