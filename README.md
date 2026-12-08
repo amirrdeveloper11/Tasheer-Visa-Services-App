@@ -1,6 +1,4 @@
-git remote add origin https://github.com/amirrdeveloper11/Tasheer-.git
-git branch -M main
-git push -u origin mainTasheer Visa – Flutter Application
+Tasheer Visa – Flutter Application
 
 A modern Flutter demo application inspired by the Tasheer Connect visa services platform, designed to provide a clean, intuitive, and responsive experience for exploring visa services and appointment-related information.
 
