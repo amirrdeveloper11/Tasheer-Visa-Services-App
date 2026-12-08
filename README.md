@@ -1,10 +1,8 @@
-Tasheer Visa – Flutter Application
+Tasheer Visa is a modern Flutter application inspired by the Tasheer Connect visa services platform. It provides a user-friendly digital experience for exploring visa services, viewing service information, and navigating appointment-related options through a clean and intuitive interface.
 
-A modern Flutter demo application inspired by the Tasheer Connect visa services platform, designed to provide a clean, intuitive, and responsive experience for exploring visa services and appointment-related information.
+The application features a modern Material 3 design, responsive layouts, Arabic and English language support, and light and dark themes. It is developed with a focus on reusable components, clean code, maintainable architecture, and smooth navigation across Android and Web platforms.
 
-The application focuses on modern UI/UX, reusable components, maintainable code, and support for both Arabic and English.
-
-Disclaimer: This is an independent demo project created for educational and portfolio purposes. It is not an official Tasheer application and is not affiliated with or endorsed by Tasheer. The application currently uses static demo data and does not connect to Tasheer's backend or official APIs.
+This project is an independent demo built for educational and portfolio purposes, currently using static data without backend or API integration.
 
 Overview
 
